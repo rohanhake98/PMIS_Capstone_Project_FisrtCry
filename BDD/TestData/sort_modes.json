@@ -1,0 +1,20 @@
+[
+  {
+    "label": "Price: Low To High",
+    "hash": "PriceLowToHigh",
+    "metric": "price",
+    "order": "asc"
+  },
+  {
+    "label": "Price: High To Low",
+    "hash": "PriceHighToLow",
+    "metric": "price",
+    "order": "desc"
+  },
+  {
+    "label": "Discount",
+    "hash": "HighestDiscount",
+    "metric": "discount",
+    "order": "desc"
+  }
+]
