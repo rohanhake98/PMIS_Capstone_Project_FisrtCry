@@ -1,0 +1,23 @@
+{
+  "name": "firstcry",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:cucumber": "cucumber-js",
+    "test:cucumber:chromium": "cucumber-js --profile chromium",
+    "test:cucumber:firefox": "cucumber-js --profile firefox",
+    "test:cucumber:webkit": "cucumber-js --profile webkit",
+    "test:cucumber:multibrowser": "node BDD/utils/multiBrowserRunner.js",
+    "test:playwright": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
