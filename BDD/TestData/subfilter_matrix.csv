@@ -1,0 +1,7 @@
+placeholder,query,expect_match
+Search By Brand,cetaphil,yes
+Search By Brand,@@@###,no
+Search By Price,250,yes
+Search By Price,999999,no
+Search By Color,Pink,yes
+Search By Color,zzzzz,no
