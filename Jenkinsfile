@@ -48,6 +48,18 @@ pipeline {
                 artifacts: 'reports/**/*,test-results/**/*',
                 allowEmptyArchive: true
             )
+            script {
+                if (fileExists('reports/cucumber-report.json')) {
+                    cucumber(
+                        buildStatus: 'UNSTABLE',
+                        reportTitle: 'FirstCry Automation Report',
+                        jsonReportDirectory: 'reports',
+                        fileIncludePattern: 'cucumber-report.json'
+                    )
+                } else {
+                    echo 'Cucumber JSON report not found.'
+                }
+            }
         }
 
         success {
