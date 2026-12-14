@@ -16,7 +16,14 @@ const baseConfig = {
 
 module.exports = {
   default: baseConfig,
+
   chromium: { ...baseConfig, worldParameters: { browser: 'chromium' } },
   firefox: { ...baseConfig, worldParameters: { browser: 'firefox' } },
   webkit: { ...baseConfig, worldParameters: { browser: 'webkit' } },
+
+  positive: { ...baseConfig, tags: '@Positive' },
+  negative: { ...baseConfig, tags: '@Negative' },
+  static: { ...baseConfig, tags: '@Static' },
+  datadriven: { ...baseConfig, tags: '@DataDrivenJSON or @DataDrivenCSV' },
+  parameterized: { ...baseConfig, tags: '@Parameterized' },
 };
